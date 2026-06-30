@@ -110,8 +110,8 @@
 						</configuration>
 					</execution>
 					<execution>
-						<id>default-testCompile</id>
-						<phase>test-compile</phase>
+						</id>
+						<phase>compile</phase>
 						<goals>
 							<goal>testCompile</goal>
 						</goals>
